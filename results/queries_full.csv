@@ -1,0 +1,43 @@
+query,target,type,rank
+orange spray bottle,orange_spray,object,7
+a bottle of orange spray,orange_spray,object,14
+an orange bottle with a spray nozzle,orange_spray,object,4
+Lysol wipes,lysol_wipe,object,10
+a container of disinfectant wipes,lysol_wipe,object,12
+a tub of cleaning wipes,lysol_wipe,object,19
+a ukulele,ukelele,object,1
+a small four-string guitar,ukelele,object,1
+a small wooden string instrument,ukelele,object,1
+an iPad,ipad,object,1
+a tablet computer,ipad,object,1
+a tablet lying on a table,ipad,object,1
+a battery pack,battery_pack,object,2
+a portable power bank,battery_pack,object,1
+an external battery for charging a phone,battery_pack,object,1
+a wolf plush toy,wolf_plush,object,1
+a stuffed wolf,wolf_plush,object,1
+a soft toy shaped like a wolf,wolf_plush,object,1
+a yellow and orange plush toy,yellow_orange_plush,object,46
+a yellow and orange stuffed animal,yellow_orange_plush,object,47
+a soft toy that is yellow and orange,yellow_orange_plush,object,52
+a can of spray paint,spray_paint,object,1
+spray paint,spray_paint,object,1
+an aerosol paint can,spray_paint,object,1
+a pink ball,pink_ball,object,1
+a ball that is pink,pink_ball,object,1
+a pink ball on the floor,pink_ball,object,1
+a study,study,room,1
+a home office,study,room,1
+a room with a desk for working,study,room,1
+a family room,family_room,room,3
+a room with a couch and coffee table,family_room,room,1
+a casual sitting area at home,family_room,room,3
+a dining room,dining_room,room,1
+a room with a dining table,dining_room,room,1
+a place where people eat meals,dining_room,room,1
+a sunroom,sun_room,room,1
+a bright room with many windows,sun_room,room,3
+an enclosed porch,sun_room,room,1
+a living room,living_room,room,2
+a lounge with a couch,living_room,room,1
+a sitting room at home,living_room,room,1
