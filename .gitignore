@@ -1,5 +1,6 @@
-# Private footage, frames, labels and metadata
+# Private planning documents, footage, frames, labels and metadata
 data/
+roadmap.md
 *.mp4
 *.mov
 *.MOV
