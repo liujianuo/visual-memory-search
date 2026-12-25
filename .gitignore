@@ -1,0 +1,42 @@
+# Private footage, frames, labels and metadata
+data/
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.heic
+*.HEIC
+
+# Embeddings and indexes (derived from private footage)
+*.npy
+*.npz
+*.faiss
+*.index
+embeddings/
+indexes/
+
+# Model weights and training runs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+runs/
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment, editor and OS files
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
