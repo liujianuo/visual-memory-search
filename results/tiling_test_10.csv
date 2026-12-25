@@ -1,0 +1,11 @@
+object,visible,full_rank,full_top_score,tiled_rank,tiled_top_score
+console_controller,True,4,0.234,1,0.287
+paper_crane,True,1,0.23,1,0.31
+tape_dispenser,True,35,0.271,1,0.276
+red_balloon,True,57,0.221,13,0.253
+green_car,True,50,0.213,2,0.251
+green_disc,True,26,0.229,21,0.267
+pcb_board,True,8,0.212,1,0.235
+blue_cup,True,9,0.201,4,0.244
+orange_fox_toy,True,1,0.205,1,0.249
+green_lanyard,True,30,0.218,23,0.28
