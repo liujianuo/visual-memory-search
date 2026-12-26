@@ -17,6 +17,9 @@ roadmap.md
 embeddings/
 indexes/
 
+# Scratch logs and metrics
+results/logs/
+
 # Model weights and training runs
 *.pt
 *.pth
