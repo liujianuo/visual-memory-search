@@ -1,0 +1,29 @@
+Temporal baseline: latest match above 0.25, sessions s01-s03
+
+last_seen: an iPad
+Last seen 2026-12-26T14:46:24 (s03)
+Score 0.251  data/frames/s03/s03_00084.jpg
+
+last_seen: a pink ball
+Last seen 2026-12-26T14:45:24 (s03)
+Score 0.251  data/frames/s03/s03_00024.jpg
+
+last_seen: a bicycle
+Last seen 2026-12-25T15:07:07 (s02)
+Score 0.264  data/frames/s02/s02_00127.jpg
+
+search s03 tiled: an iPad
+0.267    13.0s  data/frames/s03/s03_00013.jpg
+0.267    56.0s  data/frames/s03/s03_00056.jpg
+0.264    57.0s  data/frames/s03/s03_00057.jpg
+0.262     9.0s  data/frames/s03/s03_00009.jpg
+0.255    59.0s  data/frames/s03/s03_00059.jpg
+
+search s03 tiled: a pink ball
+0.278    15.0s  data/frames/s03/s03_00015.jpg
+0.277    17.0s  data/frames/s03/s03_00017.jpg
+0.270    16.0s  data/frames/s03/s03_00016.jpg
+0.258    18.0s  data/frames/s03/s03_00018.jpg
+0.251    24.0s  data/frames/s03/s03_00024.jpg
+
+Ground truth (s03): iPad 0:52-1:00, pink_ball 0:14-0:19, no bicycle labeled
