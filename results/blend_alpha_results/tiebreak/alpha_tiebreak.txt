@@ -1,0 +1,9 @@
+blend0.25 object n= 27  R@1 0.63  R@5 0.89  R@10 0.93  MRR 0.746
+blend0.25 room   n= 15  R@1 0.60  R@5 1.00  R@10 1.00  MRR 0.752
+blend0.25 all    n= 42  R@1 0.62  R@5 0.93  R@10 0.95  MRR 0.748
+blend0.3  object n= 27  R@1 0.74  R@5 0.89  R@10 0.93  MRR 0.798
+blend0.3  room   n= 15  R@1 0.60  R@5 1.00  R@10 1.00  MRR 0.752
+blend0.3  all    n= 42  R@1 0.69  R@5 0.93  R@10 0.95  MRR 0.782
+blend0.6  object n= 27  R@1 0.74  R@5 0.81  R@10 0.89  MRR 0.789
+blend0.6  room   n= 15  R@1 0.67  R@5 1.00  R@10 1.00  MRR 0.780
+blend0.6  all    n= 42  R@1 0.71  R@5 0.88  R@10 0.93  MRR 0.786
