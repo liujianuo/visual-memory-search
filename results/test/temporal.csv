@@ -1,0 +1,253 @@
+scope,searched,dim,query,outcome,frame
+session,s05,256,orange spray bottle,missed,
+session,s05,256,a bottle of orange spray,missed,
+session,s05,256,an orange bottle with a spray nozzle,missed,
+session,s05,256,Lysol wipes,missed,
+session,s05,256,a container of disinfectant wipes,missed,
+session,s05,256,a tub of cleaning wipes,missed,
+session,s05,256,a ukulele,correct,s05_00143
+session,s05,256,a small four-string guitar,missed,
+session,s05,256,a small wooden string instrument,correct,s05_00142
+session,s05,256,an iPad,missed,
+session,s05,256,a tablet computer,missed,
+session,s05,256,a tablet lying on a table,missed,
+session,s05,256,a battery pack,wrong,s05_00122
+session,s05,256,a rechargable portable battery,missed,
+session,s05,256,an external battery for a power tool,missed,
+session,s05,256,a wolf plush toy,missed,
+session,s05,256,a stuffed wolf,missed,
+session,s05,256,a soft toy shaped like a wolf,missed,
+session,s05,256,a yellow and orange plush toy,missed,
+session,s05,256,a yellow and orange stuffed animal,missed,
+session,s05,256,a soft toy that is yellow and orange,missed,
+session,s05,256,a can of spray paint,missed,
+session,s05,256,spray paint,missed,
+session,s05,256,an aerosol paint can,missed,
+session,s05,256,a pink ball,missed,
+session,s05,256,a woven ball that is pink,missed,
+session,s05,256,plush pink ball,missed,
+session,s05,256,a surfboard,correct_reject,
+session,s05,256,a canoe,correct_reject,
+session,s05,256,a telescope,correct_reject,
+session,s05,256,a chainsaw,correct_reject,
+session,s05,256,a wheelchair,false_positive,s05_00034
+session,s05,256,a baby stroller,correct_reject,
+session,s05,256,a drum set,correct_reject,
+session,s05,256,a hockey stick,correct_reject,
+session,s05,256,a lawn mower,correct_reject,
+session,s05,256,a camping tent,correct_reject,
+session,s05,256,a parrot,correct_reject,
+session,s05,256,a toilet,correct_reject,
+session,s05,256,a motorcycle helmet,correct_reject,
+session,s05,256,an accordion,correct_reject,
+session,s05,256,a pineapple,false_positive,s05_00139
+session,s05,512,orange spray bottle,wrong,s05_00056
+session,s05,512,a bottle of orange spray,wrong,s05_00056
+session,s05,512,an orange bottle with a spray nozzle,wrong,s05_00057
+session,s05,512,Lysol wipes,missed,
+session,s05,512,a container of disinfectant wipes,missed,
+session,s05,512,a tub of cleaning wipes,missed,
+session,s05,512,a ukulele,correct,s05_00143
+session,s05,512,a small four-string guitar,correct,s05_00143
+session,s05,512,a small wooden string instrument,correct,s05_00142
+session,s05,512,an iPad,correct,s05_00004
+session,s05,512,a tablet computer,correct,s05_00004
+session,s05,512,a tablet lying on a table,wrong,s05_00056
+session,s05,512,a battery pack,missed,
+session,s05,512,a rechargable portable battery,missed,
+session,s05,512,an external battery for a power tool,missed,
+session,s05,512,a wolf plush toy,missed,
+session,s05,512,a stuffed wolf,missed,
+session,s05,512,a soft toy shaped like a wolf,missed,
+session,s05,512,a yellow and orange plush toy,missed,
+session,s05,512,a yellow and orange stuffed animal,missed,
+session,s05,512,a soft toy that is yellow and orange,missed,
+session,s05,512,a can of spray paint,wrong,s05_00011
+session,s05,512,spray paint,wrong,s05_00099
+session,s05,512,an aerosol paint can,missed,
+session,s05,512,a pink ball,correct,s05_00007
+session,s05,512,a woven ball that is pink,correct,s05_00007
+session,s05,512,plush pink ball,correct,s05_00007
+session,s05,512,a surfboard,correct_reject,
+session,s05,512,a canoe,correct_reject,
+session,s05,512,a telescope,correct_reject,
+session,s05,512,a chainsaw,correct_reject,
+session,s05,512,a wheelchair,correct_reject,
+session,s05,512,a baby stroller,correct_reject,
+session,s05,512,a drum set,correct_reject,
+session,s05,512,a hockey stick,correct_reject,
+session,s05,512,a lawn mower,correct_reject,
+session,s05,512,a camping tent,correct_reject,
+session,s05,512,a parrot,correct_reject,
+session,s05,512,a toilet,false_positive,s05_00098
+session,s05,512,a motorcycle helmet,correct_reject,
+session,s05,512,an accordion,correct_reject,
+session,s05,512,a pineapple,correct_reject,
+session,s06,256,orange spray bottle,missed,
+session,s06,256,a bottle of orange spray,missed,
+session,s06,256,an orange bottle with a spray nozzle,missed,
+session,s06,256,Lysol wipes,correct,s06_00120
+session,s06,256,a container of disinfectant wipes,missed,
+session,s06,256,a tub of cleaning wipes,missed,
+session,s06,256,a ukulele,correct,s06_00132
+session,s06,256,a small four-string guitar,missed,
+session,s06,256,a small wooden string instrument,missed,
+session,s06,256,an iPad,missed,
+session,s06,256,a tablet computer,missed,
+session,s06,256,a tablet lying on a table,missed,
+session,s06,256,a battery pack,missed,
+session,s06,256,a rechargable portable battery,missed,
+session,s06,256,an external battery for a power tool,missed,
+session,s06,256,a wolf plush toy,missed,
+session,s06,256,a stuffed wolf,missed,
+session,s06,256,a soft toy shaped like a wolf,missed,
+session,s06,256,a yellow and orange plush toy,missed,
+session,s06,256,a yellow and orange stuffed animal,missed,
+session,s06,256,a soft toy that is yellow and orange,missed,
+session,s06,256,a can of spray paint,missed,
+session,s06,256,spray paint,missed,
+session,s06,256,an aerosol paint can,wrong,s06_00120
+session,s06,256,a pink ball,missed,
+session,s06,256,a woven ball that is pink,missed,
+session,s06,256,plush pink ball,missed,
+session,s06,256,a surfboard,correct_reject,
+session,s06,256,a canoe,correct_reject,
+session,s06,256,a telescope,correct_reject,
+session,s06,256,a chainsaw,false_positive,s06_00049
+session,s06,256,a wheelchair,correct_reject,
+session,s06,256,a baby stroller,correct_reject,
+session,s06,256,a drum set,correct_reject,
+session,s06,256,a hockey stick,correct_reject,
+session,s06,256,a lawn mower,correct_reject,
+session,s06,256,a camping tent,false_positive,s06_00124
+session,s06,256,a parrot,correct_reject,
+session,s06,256,a toilet,correct_reject,
+session,s06,256,a motorcycle helmet,correct_reject,
+session,s06,256,an accordion,correct_reject,
+session,s06,256,a pineapple,correct_reject,
+session,s06,512,orange spray bottle,missed,
+session,s06,512,a bottle of orange spray,missed,
+session,s06,512,an orange bottle with a spray nozzle,missed,
+session,s06,512,Lysol wipes,correct,s06_00122
+session,s06,512,a container of disinfectant wipes,correct,s06_00120
+session,s06,512,a tub of cleaning wipes,correct,s06_00120
+session,s06,512,a ukulele,correct,s06_00131
+session,s06,512,a small four-string guitar,correct,s06_00132
+session,s06,512,a small wooden string instrument,correct,s06_00132
+session,s06,512,an iPad,correct,s06_00004
+session,s06,512,a tablet computer,correct,s06_00004
+session,s06,512,a tablet lying on a table,wrong,s06_00063
+session,s06,512,a battery pack,missed,
+session,s06,512,a rechargable portable battery,missed,
+session,s06,512,an external battery for a power tool,missed,
+session,s06,512,a wolf plush toy,missed,
+session,s06,512,a stuffed wolf,wrong,s06_00135
+session,s06,512,a soft toy shaped like a wolf,missed,
+session,s06,512,a yellow and orange plush toy,missed,
+session,s06,512,a yellow and orange stuffed animal,wrong,s06_00136
+session,s06,512,a soft toy that is yellow and orange,missed,
+session,s06,512,a can of spray paint,wrong,s06_00120
+session,s06,512,spray paint,wrong,s06_00123
+session,s06,512,an aerosol paint can,wrong,s06_00122
+session,s06,512,a pink ball,correct,s06_00128
+session,s06,512,a woven ball that is pink,correct,s06_00128
+session,s06,512,plush pink ball,correct,s06_00128
+session,s06,512,a surfboard,correct_reject,
+session,s06,512,a canoe,correct_reject,
+session,s06,512,a telescope,correct_reject,
+session,s06,512,a chainsaw,false_positive,s06_00049
+session,s06,512,a wheelchair,correct_reject,
+session,s06,512,a baby stroller,correct_reject,
+session,s06,512,a drum set,correct_reject,
+session,s06,512,a hockey stick,false_positive,s06_00048
+session,s06,512,a lawn mower,correct_reject,
+session,s06,512,a camping tent,correct_reject,
+session,s06,512,a parrot,correct_reject,
+session,s06,512,a toilet,correct_reject,
+session,s06,512,a motorcycle helmet,correct_reject,
+session,s06,512,an accordion,correct_reject,
+session,s06,512,a pineapple,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,orange spray bottle,missed,
+history,s01+s02+s03+s04+s05+s06,256,a bottle of orange spray,missed,
+history,s01+s02+s03+s04+s05+s06,256,an orange bottle with a spray nozzle,missed,
+history,s01+s02+s03+s04+s05+s06,256,Lysol wipes,correct,s06_00120
+history,s01+s02+s03+s04+s05+s06,256,a container of disinfectant wipes,missed,
+history,s01+s02+s03+s04+s05+s06,256,a tub of cleaning wipes,missed,
+history,s01+s02+s03+s04+s05+s06,256,a ukulele,wrong,s05_00143
+history,s01+s02+s03+s04+s05+s06,256,a small four-string guitar,wrong,s03_00035
+history,s01+s02+s03+s04+s05+s06,256,a small wooden string instrument,missed,
+history,s01+s02+s03+s04+s05+s06,256,an iPad,missed,
+history,s01+s02+s03+s04+s05+s06,256,a tablet computer,missed,
+history,s01+s02+s03+s04+s05+s06,256,a tablet lying on a table,missed,
+history,s01+s02+s03+s04+s05+s06,256,a battery pack,wrong,s05_00122
+history,s01+s02+s03+s04+s05+s06,256,a rechargable portable battery,wrong,s04_00129
+history,s01+s02+s03+s04+s05+s06,256,an external battery for a power tool,wrong,s01_00113
+history,s01+s02+s03+s04+s05+s06,256,a wolf plush toy,wrong,s04_00143
+history,s01+s02+s03+s04+s05+s06,256,a stuffed wolf,wrong,s04_00143
+history,s01+s02+s03+s04+s05+s06,256,a soft toy shaped like a wolf,wrong,s04_00143
+history,s01+s02+s03+s04+s05+s06,256,a yellow and orange plush toy,missed,
+history,s01+s02+s03+s04+s05+s06,256,a yellow and orange stuffed animal,missed,
+history,s01+s02+s03+s04+s05+s06,256,a soft toy that is yellow and orange,missed,
+history,s01+s02+s03+s04+s05+s06,256,a can of spray paint,missed,
+history,s01+s02+s03+s04+s05+s06,256,spray paint,missed,
+history,s01+s02+s03+s04+s05+s06,256,an aerosol paint can,wrong,s06_00120
+history,s01+s02+s03+s04+s05+s06,256,a pink ball,missed,
+history,s01+s02+s03+s04+s05+s06,256,a woven ball that is pink,missed,
+history,s01+s02+s03+s04+s05+s06,256,plush pink ball,missed,
+history,s01+s02+s03+s04+s05+s06,256,a surfboard,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a canoe,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a telescope,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a chainsaw,false_positive,s06_00049
+history,s01+s02+s03+s04+s05+s06,256,a wheelchair,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a baby stroller,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a drum set,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a hockey stick,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a lawn mower,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a camping tent,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a parrot,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a toilet,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a motorcycle helmet,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,an accordion,correct_reject,
+history,s01+s02+s03+s04+s05+s06,256,a pineapple,false_positive,s05_00139
+history,s01+s02+s03+s04+s05+s06,512,orange spray bottle,wrong,s05_00056
+history,s01+s02+s03+s04+s05+s06,512,a bottle of orange spray,wrong,s05_00056
+history,s01+s02+s03+s04+s05+s06,512,an orange bottle with a spray nozzle,wrong,s05_00057
+history,s01+s02+s03+s04+s05+s06,512,Lysol wipes,correct,s06_00122
+history,s01+s02+s03+s04+s05+s06,512,a container of disinfectant wipes,correct,s06_00120
+history,s01+s02+s03+s04+s05+s06,512,a tub of cleaning wipes,correct,s06_00120
+history,s01+s02+s03+s04+s05+s06,512,a ukulele,correct,s06_00131
+history,s01+s02+s03+s04+s05+s06,512,a small four-string guitar,correct,s06_00132
+history,s01+s02+s03+s04+s05+s06,512,a small wooden string instrument,correct,s06_00132
+history,s01+s02+s03+s04+s05+s06,512,an iPad,correct,s06_00004
+history,s01+s02+s03+s04+s05+s06,512,a tablet computer,correct,s06_00004
+history,s01+s02+s03+s04+s05+s06,512,a tablet lying on a table,wrong,s06_00063
+history,s01+s02+s03+s04+s05+s06,512,a battery pack,wrong,s04_00129
+history,s01+s02+s03+s04+s05+s06,512,a rechargable portable battery,wrong,s04_00129
+history,s01+s02+s03+s04+s05+s06,512,an external battery for a power tool,wrong,s03_00005
+history,s01+s02+s03+s04+s05+s06,512,a wolf plush toy,wrong,s04_00143
+history,s01+s02+s03+s04+s05+s06,512,a stuffed wolf,wrong,s06_00135
+history,s01+s02+s03+s04+s05+s06,512,a soft toy shaped like a wolf,wrong,s04_00143
+history,s01+s02+s03+s04+s05+s06,512,a yellow and orange plush toy,wrong,s02_00164
+history,s01+s02+s03+s04+s05+s06,512,a yellow and orange stuffed animal,wrong,s06_00136
+history,s01+s02+s03+s04+s05+s06,512,a soft toy that is yellow and orange,missed,
+history,s01+s02+s03+s04+s05+s06,512,a can of spray paint,wrong,s06_00120
+history,s01+s02+s03+s04+s05+s06,512,spray paint,wrong,s06_00123
+history,s01+s02+s03+s04+s05+s06,512,an aerosol paint can,wrong,s06_00122
+history,s01+s02+s03+s04+s05+s06,512,a pink ball,correct,s06_00128
+history,s01+s02+s03+s04+s05+s06,512,a woven ball that is pink,correct,s06_00128
+history,s01+s02+s03+s04+s05+s06,512,plush pink ball,correct,s06_00128
+history,s01+s02+s03+s04+s05+s06,512,a surfboard,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a canoe,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a telescope,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a chainsaw,false_positive,s06_00049
+history,s01+s02+s03+s04+s05+s06,512,a wheelchair,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a baby stroller,false_positive,s02_00121
+history,s01+s02+s03+s04+s05+s06,512,a drum set,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a hockey stick,false_positive,s06_00048
+history,s01+s02+s03+s04+s05+s06,512,a lawn mower,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a camping tent,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a parrot,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a toilet,false_positive,s05_00098
+history,s01+s02+s03+s04+s05+s06,512,a motorcycle helmet,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,an accordion,correct_reject,
+history,s01+s02+s03+s04+s05+s06,512,a pineapple,false_positive,s01_00173

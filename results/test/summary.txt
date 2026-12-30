@@ -1,0 +1,63 @@
+Frames kept after dedup: 294/294
+
+RETRIEVAL (value [95% CI])
+object R@1  full_512       +0.556 [+0.222, +0.889]
+object R@1  tiled_512      +0.852 [+0.630, +1.000]
+object R@1  blend_512      +0.704 [+0.407, +0.926]
+object R@1  main           +0.741 [+0.444, +0.963]
+object R@1  main-full_512  +0.185 [+0.000, +0.444]
+object R@5  full_512       +0.704 [+0.407, +0.926]
+object R@5  tiled_512      +0.963 [+0.889, +1.000]
+object R@5  blend_512      +0.815 [+0.556, +1.000]
+object R@5  main           +0.778 [+0.519, +0.963]
+object R@5  main-full_512  +0.074 [+0.000, +0.185]
+object MRR  full_512       +0.633 [+0.345, +0.901]
+object MRR  tiled_512      +0.898 [+0.744, +1.000]
+object MRR  blend_512      +0.767 [+0.511, +0.954]
+object MRR  main           +0.769 [+0.497, +0.968]
+object MRR  main-full_512  +0.136 [+0.006, +0.320]
+room   R@1  full_512       +0.600 [+0.467, +0.667]
+room   R@1  tiled_512      +0.467 [+0.200, +0.667]
+room   R@1  blend_512      +0.600 [+0.467, +0.667]
+room   R@1  main           +0.600 [+0.467, +0.667]
+room   R@1  main-full_512  +0.000 [+0.000, +0.000]
+room   R@5  full_512       +0.867 [+0.733, +1.000]
+room   R@5  tiled_512      +0.867 [+0.600, +1.000]
+room   R@5  blend_512      +0.867 [+0.733, +1.000]
+room   R@5  main           +0.933 [+0.800, +1.000]
+room   R@5  main-full_512  +0.067 [+0.000, +0.200]
+room   MRR  full_512       +0.701 [+0.560, +0.797]
+room   MRR  tiled_512      +0.648 [+0.475, +0.822]
+room   MRR  blend_512      +0.704 [+0.568, +0.798]
+room   MRR  main           +0.742 [+0.633, +0.822]
+room   MRR  main-full_512  +0.042 [-0.007, +0.095]
+all    R@1  full_512       +0.571 [+0.357, +0.786]
+all    R@1  tiled_512      +0.714 [+0.524, +0.881]
+all    R@1  blend_512      +0.667 [+0.476, +0.833]
+all    R@1  main           +0.690 [+0.500, +0.857]
+all    R@1  main-full_512  +0.119 [+0.000, +0.286]
+all    R@5  full_512       +0.762 [+0.571, +0.929]
+all    R@5  tiled_512      +0.929 [+0.810, +1.000]
+all    R@5  blend_512      +0.833 [+0.667, +0.976]
+all    R@5  main           +0.833 [+0.667, +0.976]
+all    R@5  main-full_512  +0.071 [+0.000, +0.143]
+all    MRR  full_512       +0.657 [+0.470, +0.834]
+all    MRR  tiled_512      +0.809 [+0.673, +0.927]
+all    MRR  blend_512      +0.745 [+0.581, +0.888]
+all    MRR  main           +0.760 [+0.590, +0.903]
+all    MRR  main-full_512  +0.103 [+0.015, +0.233]
+
+TEMPORAL
+session  256: {'correct': 4, 'wrong': 2, 'missed': 48, 'false_positive': 4, 'correct_reject': 26}
+session  512: {'correct': 19, 'wrong': 12, 'missed': 23, 'false_positive': 3, 'correct_reject': 27}
+history  256: {'correct': 1, 'wrong': 9, 'missed': 17, 'false_positive': 2, 'correct_reject': 13}
+history  512: {'correct': 11, 'wrong': 15, 'missed': 1, 'false_positive': 5, 'correct_reject': 10}
+
+BEEN HERE
+missed 0.165 of 284 familiar frames
+false positives 0.226 of 93 unfamiliar frames
+best match in right room 0.926
+  unf_4: accepted 0.148
+  unf_5: accepted 0.150
+  unf_6: accepted 0.478
+  unf_7: accepted 0.130

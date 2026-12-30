@@ -1,0 +1,169 @@
+query,target,type,method,rank
+orange spray bottle,orange_spray,object,full_512,1
+a bottle of orange spray,orange_spray,object,full_512,1
+an orange bottle with a spray nozzle,orange_spray,object,full_512,1
+Lysol wipes,lysol_wipe,object,full_512,1
+a container of disinfectant wipes,lysol_wipe,object,full_512,1
+a tub of cleaning wipes,lysol_wipe,object,full_512,1
+a ukulele,ukelele,object,full_512,1
+a small four-string guitar,ukelele,object,full_512,1
+a small wooden string instrument,ukelele,object,full_512,1
+an iPad,ipad,object,full_512,1
+a tablet computer,ipad,object,full_512,1
+a tablet lying on a table,ipad,object,full_512,1
+a battery pack,battery_pack,object,full_512,8
+a rechargable portable battery,battery_pack,object,full_512,2
+an external battery for a power tool,battery_pack,object,full_512,2
+a wolf plush toy,wolf_plush,object,full_512,29
+a stuffed wolf,wolf_plush,object,full_512,40
+a soft toy shaped like a wolf,wolf_plush,object,full_512,32
+a yellow and orange plush toy,yellow_orange_plush,object,full_512,9
+a yellow and orange stuffed animal,yellow_orange_plush,object,full_512,5
+a soft toy that is yellow and orange,yellow_orange_plush,object,full_512,4
+a can of spray paint,spray_paint,object,full_512,10
+spray paint,spray_paint,object,full_512,11
+an aerosol paint can,spray_paint,object,full_512,8
+a pink ball,pink_ball,object,full_512,1
+a woven ball that is pink,pink_ball,object,full_512,1
+plush pink ball,pink_ball,object,full_512,1
+a study,study,room,full_512,8
+a home office,study,room,full_512,1
+a room with a desk for working,study,room,full_512,1
+a family room,family_room,room,full_512,1
+a room with a couch and coffee table,family_room,room,full_512,3
+a casual sitting area at home,family_room,room,full_512,1
+a dining room,dining_room,room,full_512,1
+a room with a dining table,dining_room,room,full_512,1
+a place where people eat meals,dining_room,room,full_512,4
+a sunroom,sun_room,room,full_512,1
+a bright room with many windows,sun_room,room,full_512,1
+an enclosed porch,sun_room,room,full_512,2
+a living room,living_room,room,full_512,10
+a lounge with a couch,living_room,room,full_512,1
+a sitting room at home,living_room,room,full_512,5
+orange spray bottle,orange_spray,object,tiled_512,1
+a bottle of orange spray,orange_spray,object,tiled_512,1
+an orange bottle with a spray nozzle,orange_spray,object,tiled_512,1
+Lysol wipes,lysol_wipe,object,tiled_512,1
+a container of disinfectant wipes,lysol_wipe,object,tiled_512,1
+a tub of cleaning wipes,lysol_wipe,object,tiled_512,1
+a ukulele,ukelele,object,tiled_512,1
+a small four-string guitar,ukelele,object,tiled_512,1
+a small wooden string instrument,ukelele,object,tiled_512,1
+an iPad,ipad,object,tiled_512,1
+a tablet computer,ipad,object,tiled_512,1
+a tablet lying on a table,ipad,object,tiled_512,1
+a battery pack,battery_pack,object,tiled_512,1
+a rechargable portable battery,battery_pack,object,tiled_512,1
+an external battery for a power tool,battery_pack,object,tiled_512,1
+a wolf plush toy,wolf_plush,object,tiled_512,3
+a stuffed wolf,wolf_plush,object,tiled_512,12
+a soft toy shaped like a wolf,wolf_plush,object,tiled_512,2
+a yellow and orange plush toy,yellow_orange_plush,object,tiled_512,1
+a yellow and orange stuffed animal,yellow_orange_plush,object,tiled_512,1
+a soft toy that is yellow and orange,yellow_orange_plush,object,tiled_512,1
+a can of spray paint,spray_paint,object,tiled_512,1
+spray paint,spray_paint,object,tiled_512,1
+an aerosol paint can,spray_paint,object,tiled_512,3
+a pink ball,pink_ball,object,tiled_512,1
+a woven ball that is pink,pink_ball,object,tiled_512,1
+plush pink ball,pink_ball,object,tiled_512,1
+a study,study,room,tiled_512,3
+a home office,study,room,tiled_512,3
+a room with a desk for working,study,room,tiled_512,2
+a family room,family_room,room,tiled_512,1
+a room with a couch and coffee table,family_room,room,tiled_512,2
+a casual sitting area at home,family_room,room,tiled_512,1
+a dining room,dining_room,room,tiled_512,1
+a room with a dining table,dining_room,room,tiled_512,1
+a place where people eat meals,dining_room,room,tiled_512,3
+a sunroom,sun_room,room,tiled_512,1
+a bright room with many windows,sun_room,room,tiled_512,1
+an enclosed porch,sun_room,room,tiled_512,2
+a living room,living_room,room,tiled_512,17
+a lounge with a couch,living_room,room,tiled_512,1
+a sitting room at home,living_room,room,tiled_512,6
+orange spray bottle,orange_spray,object,blend_512,1
+a bottle of orange spray,orange_spray,object,blend_512,1
+an orange bottle with a spray nozzle,orange_spray,object,blend_512,1
+Lysol wipes,lysol_wipe,object,blend_512,1
+a container of disinfectant wipes,lysol_wipe,object,blend_512,1
+a tub of cleaning wipes,lysol_wipe,object,blend_512,1
+a ukulele,ukelele,object,blend_512,1
+a small four-string guitar,ukelele,object,blend_512,1
+a small wooden string instrument,ukelele,object,blend_512,1
+an iPad,ipad,object,blend_512,1
+a tablet computer,ipad,object,blend_512,1
+a tablet lying on a table,ipad,object,blend_512,1
+a battery pack,battery_pack,object,blend_512,4
+a rechargable portable battery,battery_pack,object,blend_512,2
+an external battery for a power tool,battery_pack,object,blend_512,1
+a wolf plush toy,wolf_plush,object,blend_512,15
+a stuffed wolf,wolf_plush,object,blend_512,23
+a soft toy shaped like a wolf,wolf_plush,object,blend_512,19
+a yellow and orange plush toy,yellow_orange_plush,object,blend_512,1
+a yellow and orange stuffed animal,yellow_orange_plush,object,blend_512,1
+a soft toy that is yellow and orange,yellow_orange_plush,object,blend_512,1
+a can of spray paint,spray_paint,object,blend_512,7
+spray paint,spray_paint,object,blend_512,2
+an aerosol paint can,spray_paint,object,blend_512,6
+a pink ball,pink_ball,object,blend_512,1
+a woven ball that is pink,pink_ball,object,blend_512,1
+plush pink ball,pink_ball,object,blend_512,1
+a study,study,room,blend_512,7
+a home office,study,room,blend_512,1
+a room with a desk for working,study,room,blend_512,1
+a family room,family_room,room,blend_512,1
+a room with a couch and coffee table,family_room,room,blend_512,3
+a casual sitting area at home,family_room,room,blend_512,1
+a dining room,dining_room,room,blend_512,1
+a room with a dining table,dining_room,room,blend_512,1
+a place where people eat meals,dining_room,room,blend_512,4
+a sunroom,sun_room,room,blend_512,1
+a bright room with many windows,sun_room,room,blend_512,1
+an enclosed porch,sun_room,room,blend_512,2
+a living room,living_room,room,blend_512,11
+a lounge with a couch,living_room,room,blend_512,1
+a sitting room at home,living_room,room,blend_512,4
+orange spray bottle,orange_spray,object,main,1
+a bottle of orange spray,orange_spray,object,main,1
+an orange bottle with a spray nozzle,orange_spray,object,main,1
+Lysol wipes,lysol_wipe,object,main,1
+a container of disinfectant wipes,lysol_wipe,object,main,1
+a tub of cleaning wipes,lysol_wipe,object,main,1
+a ukulele,ukelele,object,main,1
+a small four-string guitar,ukelele,object,main,1
+a small wooden string instrument,ukelele,object,main,1
+an iPad,ipad,object,main,1
+a tablet computer,ipad,object,main,1
+a tablet lying on a table,ipad,object,main,1
+a battery pack,battery_pack,object,main,7
+a rechargable portable battery,battery_pack,object,main,1
+an external battery for a power tool,battery_pack,object,main,1
+a wolf plush toy,wolf_plush,object,main,20
+a stuffed wolf,wolf_plush,object,main,31
+a soft toy shaped like a wolf,wolf_plush,object,main,12
+a yellow and orange plush toy,yellow_orange_plush,object,main,1
+a yellow and orange stuffed animal,yellow_orange_plush,object,main,1
+a soft toy that is yellow and orange,yellow_orange_plush,object,main,1
+a can of spray paint,spray_paint,object,main,8
+spray paint,spray_paint,object,main,5
+an aerosol paint can,spray_paint,object,main,7
+a pink ball,pink_ball,object,main,1
+a woven ball that is pink,pink_ball,object,main,1
+plush pink ball,pink_ball,object,main,1
+a study,study,room,main,1
+a home office,study,room,main,1
+a room with a desk for working,study,room,main,2
+a family room,family_room,room,main,1
+a room with a couch and coffee table,family_room,room,main,3
+a casual sitting area at home,family_room,room,main,1
+a dining room,dining_room,room,main,1
+a room with a dining table,dining_room,room,main,1
+a place where people eat meals,dining_room,room,main,5
+a sunroom,sun_room,room,main,1
+a bright room with many windows,sun_room,room,main,1
+an enclosed porch,sun_room,room,main,2
+a living room,living_room,room,main,10
+a lounge with a couch,living_room,room,main,1
+a sitting room at home,living_room,room,main,2
