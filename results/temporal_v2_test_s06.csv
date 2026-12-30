@@ -1,0 +1,5 @@
+method,params,error,correct,wrong,missed,false_pos,correct_reject
+original,"[0.245, null, 2]",0.363,11,6,10,2,13
+raw,"[0.245, null, 2]",0.363,11,6,10,2,13
+background,"[-0.055, 0.01, 2]",0.619,8,13,6,8,7
+spike,"[40, 0.25, 0.0, 2]",0.515,10,16,1,6,9
