@@ -1,0 +1,16 @@
+held-out target            n   base   head
+battery_pack               3  1.000  1.000
+dining_room                3  1.000  1.000
+family_room                3  0.381  0.147
+ipad                       3  1.000  0.118
+living_room                3  0.700  0.068
+lysol_wipe                 3  0.833  0.556
+orange_spray               3  1.000  1.000
+pink_ball                  3  0.778  0.061
+spray_paint                3  0.750  0.444
+study                      3  0.289  0.472
+sun_room                   3  0.833  0.537
+ukelele                    3  1.000  1.000
+wolf_plush                 3  1.000  1.000
+yellow_orange_plush        3  0.206  0.044
+ALL UNSEEN                42  0.769  0.532

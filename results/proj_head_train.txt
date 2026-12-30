@@ -1,0 +1,13 @@
+train pairs: 126, val pairs: 42
+epoch 0 (baseline) val: {'mrr': 0.7692743764172336, 'r1': 0.6666666666666666, 'r5': 0.9047619047619048}
+epoch  10 loss 0.003 train MRR 1.000 val MRR 0.976
+epoch  20 loss 0.001 train MRR 1.000 val MRR 0.964
+epoch  30 loss 0.001 train MRR 1.000 val MRR 0.964
+epoch  40 loss 0.000 train MRR 1.000 val MRR 0.964
+epoch  50 loss 0.000 train MRR 1.000 val MRR 0.964
+epoch  60 loss 0.000 train MRR 1.000 val MRR 0.964
+epoch  70 loss 0.001 train MRR 1.000 val MRR 1.000
+epoch  80 loss 0.001 train MRR 1.000 val MRR 1.000
+epoch  90 loss 0.000 train MRR 1.000 val MRR 0.964
+epoch 100 loss 0.000 train MRR 1.000 val MRR 1.000
+best: {'epoch': 5, 'val': {'mrr': 1.0, 'r1': 1.0, 'r5': 1.0}}

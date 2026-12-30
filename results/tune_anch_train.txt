@@ -1,0 +1,7 @@
+baseline: 0.769
+lambda     0: seen 0.988  unseen 0.537
+lambda     1: seen 1.000  unseen 0.440
+lambda     3: seen 0.988  unseen 0.403
+lambda    10: seen 0.964  unseen 0.425
+lambda    30: seen 0.960  unseen 0.463
+lambda   100: seen 0.948  unseen 0.500
