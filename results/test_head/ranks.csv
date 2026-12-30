@@ -1,0 +1,43 @@
+query,target,type,base,known,unseen
+orange spray bottle,orange_spray,object,1.0,1.0,0.16666666666666666
+a bottle of orange spray,orange_spray,object,1.0,1.0,0.2
+an orange bottle with a spray nozzle,orange_spray,object,1.0,1.0,0.16666666666666666
+Lysol wipes,lysol_wipe,object,1.0,1.0,1.0
+a container of disinfectant wipes,lysol_wipe,object,1.0,1.0,1.0
+a tub of cleaning wipes,lysol_wipe,object,1.0,1.0,1.0
+a ukulele,ukelele,object,1.0,1.0,1.0
+a small four-string guitar,ukelele,object,1.0,1.0,1.0
+a small wooden string instrument,ukelele,object,1.0,1.0,0.3333333333333333
+an iPad,ipad,object,1.0,1.0,0.3333333333333333
+a tablet computer,ipad,object,1.0,0.5,1.0
+a tablet lying on a table,ipad,object,1.0,0.14285714285714285,0.14285714285714285
+a battery pack,battery_pack,object,0.25,1.0,0.045454545454545456
+a rechargable portable battery,battery_pack,object,0.5,1.0,0.045454545454545456
+an external battery for a power tool,battery_pack,object,1.0,1.0,0.043478260869565216
+a wolf plush toy,wolf_plush,object,0.06666666666666667,1.0,0.03225806451612903
+a stuffed wolf,wolf_plush,object,0.043478260869565216,1.0,0.020833333333333332
+a soft toy shaped like a wolf,wolf_plush,object,0.05263157894736842,1.0,0.022727272727272728
+a yellow and orange plush toy,yellow_orange_plush,object,1.0,0.5,0.09090909090909091
+a yellow and orange stuffed animal,yellow_orange_plush,object,1.0,0.3333333333333333,0.09090909090909091
+a soft toy that is yellow and orange,yellow_orange_plush,object,1.0,0.5,0.08333333333333333
+a can of spray paint,spray_paint,object,0.14285714285714285,0.08333333333333333,0.25
+spray paint,spray_paint,object,0.5,0.07142857142857142,0.2
+an aerosol paint can,spray_paint,object,0.16666666666666666,0.07142857142857142,1.0
+a pink ball,pink_ball,object,1.0,1.0,1.0
+a woven ball that is pink,pink_ball,object,1.0,1.0,1.0
+plush pink ball,pink_ball,object,1.0,1.0,1.0
+a study,study,room,0.14285714285714285,1.0,1.0
+a home office,study,room,1.0,1.0,0.5
+a room with a desk for working,study,room,1.0,1.0,1.0
+a family room,family_room,room,1.0,1.0,0.06666666666666667
+a room with a couch and coffee table,family_room,room,0.3333333333333333,1.0,0.05263157894736842
+a casual sitting area at home,family_room,room,1.0,1.0,0.07692307692307693
+a dining room,dining_room,room,1.0,1.0,0.5
+a room with a dining table,dining_room,room,1.0,1.0,1.0
+a place where people eat meals,dining_room,room,0.25,1.0,0.5
+a sunroom,sun_room,room,1.0,1.0,0.5
+a bright room with many windows,sun_room,room,1.0,1.0,0.3333333333333333
+an enclosed porch,sun_room,room,0.5,1.0,0.16666666666666666
+a living room,living_room,room,0.09090909090909091,1.0,0.034482758620689655
+a lounge with a couch,living_room,room,1.0,1.0,0.058823529411764705
+a sitting room at home,living_room,room,0.25,1.0,0.034482758620689655

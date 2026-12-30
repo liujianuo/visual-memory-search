@@ -1,0 +1,9 @@
+object (n=27): base 0.767  known 0.785  unseen 0.454
+  known - base: +0.018 [-0.235, +0.303]
+  unseen - base: -0.313 [-0.565, -0.073]
+room (n=15): base 0.704  known 1.000  unseen 0.388
+  known - base: +0.296 [+0.202, +0.432]
+  unseen - base: -0.316 [-0.566, -0.045]
+all (n=42): base 0.745  known 0.862  unseen 0.431
+  known - base: +0.117 [-0.075, +0.318]
+  unseen - base: -0.314 [-0.495, -0.135]
